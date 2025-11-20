@@ -1,0 +1,389 @@
+body {
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 100px;
+    align-items: center;
+}
+
+.links {
+    list-style-type: none;
+    display: flex;
+    gap: 40px;
+    padding: 0px;
+    align-items: center;
+}
+
+.sublinks {
+    width: 200px;
+    height: 350px;
+    background-color:white;
+    display: none;
+    position: absolute;
+    top: 30px;
+    left: -30px;
+    list-style-type: none;
+    border: 2px solid black;
+}
+
+.link:hover>.sublinks {
+    display: block;
+}
+
+.link {
+    position: relative;
+}
+
+.container {
+    margin: 0px 10px;
+    height: 300px;
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.card1 {
+    width: 600px;
+    height: 300px;
+    border-radius: 30px;
+    border: 5px solid black;
+}
+
+.card2 {
+    width: 600px;
+    height: 300px;
+    border-radius: 30px;
+    border: 5px solid black;
+    box-shadow: 0px 0px 3px rgb(70, 157, 70);
+}
+
+.subcard {
+    height: 140px;
+    width: 80px;
+    justify-content: space-between;
+    overflow: none;
+}
+
+.subcontainer {
+    display: flex;
+    justify-content:space-evenly;
+    width: 100%;
+    height: 160px;
+    padding-right: 10px;
+    align-items: center;
+}
+
+.image {
+    height: 50%;
+    padding: 10px;
+}
+
+.navbar {
+    height: 65px;
+    width: 580px;
+    margin-left: 12px;
+}
+
+h2 {
+    margin-left: 30px;
+}
+
+.circle {
+    list-style-type: none;
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+    align-items: center;
+}
+
+.btn {
+    background-color: rgb(17, 17, 187);
+    border-radius: 40px;
+    color: white;
+    width: 120px;
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    border: none;
+    display: flex;
+    
+}
+.signin{
+    width: 40px;
+    height: 20px;
+    /* padding: 2px 2px;
+    justify-content: center; */
+
+}
+.bhanu {
+    display: flex;
+    gap: 50px;
+    margin: 30px auto;
+    justify-content: center;
+    width: 1230px;
+}
+
+.imagesize {
+    width: 370px;
+    height: 180px;
+    border-radius: 20px;
+}
+
+.menuIcon{
+    display: none;
+}
+
+@media screen and (max-width:600px){
+    .menuIcon{
+        display: block;
+        justify-content: start;
+    }
+    .link{
+        display: none;
+    }
+}
+
+.Booking{
+    width: 1230px;
+    height: 280px;
+    background-color:wheat;
+    display: flex;
+    gap: 50px;
+    margin: 30px auto;
+    border-radius: 20px;
+    justify-content: start;
+    
+
+    padding-left:10px;
+    padding-top: 10px;
+}
+
+
+
+
+h5{
+ margin-top: 0px;
+ margin-left: 30px;
+}
+
+.adjustment{
+    width: 150px;
+    height: 150px;
+   padding-left:500px;
+  
+    justify-content: center;
+    
+}
+
+body{
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+}
+.prakash {
+  display: flex;         
+  align-items: center;   
+  gap: 30px;             
+}
+
+.imageadj {
+  width: 300px;  
+  height: auto;
+}zz
+
+.paytm {
+  width: 150px;   
+  height: auto;
+}
+
+
+
+
+.insurance{
+    width: 1230px;
+    height: auto;
+    border: 2px solid black;
+    display: flex;
+    border-radius: 20px;
+    margin: 30px auto;
+    gap: 50px;
+    overflow: hidden;
+    padding: 20px;
+}
+
+.size{
+    background-color: white;
+    width: 550px;
+    height: 450px;
+    padding-top: 10px;
+    padding-left: 20px;
+}
+
+.smallcredit{
+    width: 230px;
+    height: 60px;
+}
+
+.pad{
+   padding: 40px 20px 20px 40px;
+}
+
+.display{
+    display: flex;
+    gap: 28px;
+}
+
+.banks{
+    width: 30%;
+    height: 50px; 
+}
+
+.sizes{
+   width: 230px;
+    height: 60px;
+    padding-top: 60px;
+    padding-left: 30px;
+}
+
+.support{
+    width: 1030px;
+    height: 50px;
+    border: 5px solid black;
+    margin: 30px auto;
+    border-radius: 100px;
+    background-color:blue;
+}
+
+.circlepaytm{
+    width: 60px;
+    height: 40px;
+}
+
+.text{
+    color: white;
+}
+
+.users{
+    width: 1090px;
+    height: 300px;
+    border: 2px solid black;
+    border-radius: 20px;
+    margin: 30px auto;
+    padding: 80px 100px;
+    position: relative;
+}
+
+.position{
+    width: 600px;
+    height: 450px;
+    top:0;
+    right: 0;
+    position: absolute;
+}
+
+.app{
+    width: 170px;
+    height: 50px;
+}
+
+.indian{
+    width:120px;
+    height: 60px;
+    padding-left: 5px;
+    padding-top: 15px;
+}
+
+.hi{
+   width: 1140px;
+   height: 450px;
+   border: 2px solid black;
+   border-radius: 20px;
+   margin: 30px auto;
+   padding: 80px 100px;
+   position: relative;
+}
+
+.hello{
+    width: 600px;
+    height: 580px;
+    top:0;
+    right: 0;
+    position: absolute;
+}
+.container1{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 100px;
+}
+
+/* Left section */
+.text-section {
+  width: 600px;
+  padding-left: 20px;
+}
+
+.text-section h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.text-section h1 span {
+  color: #00a8f3; /* highlight */
+}
+
+.text-section p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  color: #333;
+  
+  
+  
+}
+
+.btn {
+  background: #002970;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 28px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0040a5;
+}
+
+/* Right section */
+.image-section img {
+  width: 700px;
+  height: auto;
+  
+  padding-left: 150px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  .image-section img {
+    margin-top: 30px;
+  }
+}
